@@ -72,7 +72,7 @@ THEME_CONFIG = {
 }
 
 # Default loaded app. Must be one of the ids in APPS above.
-DEFAULT_APP = "drone_control_theory"
+DEFAULT_APP = "mvc_basics"
 
 HOME_TITLE = "SCS Home"
 
