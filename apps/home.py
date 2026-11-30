@@ -22,6 +22,9 @@
 # ---------------------------------------------------------------------------
 
 APPS = [
+    {"id": "mvc_basics", "label": "MVC Basics",
+     "description": "Code illustration of Model View Contoller pattern",
+     "app": "mvc_basics"},
     {"id": "drone_control_theory", "label": "Drone Control Theory",
      "description": "Control theory with a flying drone",
      "app": "drone_control_theory"},
